@@ -1,0 +1,82 @@
+body {
+  background-color: hsl(218, 23%, 16%);
+  min-width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  background-color: hsl(217, 19%, 24%);
+  flex-direction: column;
+  color: hsl(193, 38%, 86%);
+  border-radius: 1.25rem;
+  padding: 1.25rem;
+}
+
+.container .title {
+  color: hsl(150, 100%, 66%);
+  font-size: 1rem;
+}
+
+.footer {
+  font-size: 0.6875rem;
+  text-align: center;
+  color: hsl(193, 38%, 86%);
+  width: 100%;
+  margin-top: 1.25rem;
+}
+
+.link-color {
+  color: hsl(150, 100%, 66%);
+}
+
+.button {
+  align-self: center;
+  border-radius: 50%;
+  background-color: hsl(150, 100%, 66%);
+  margin-top: 1.25rem;
+  text-align: center;
+  width: 3.75rem;
+  height: 3.75rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.button:hover {
+  box-shadow: 0 0 1.25rem hsl(150, 100%, 66%);
+}
+
+.button img {
+  transition: transform 2s ease;
+}
+
+.button:hover img {
+  transform: rotate(360deg);
+}
+
+@media (max-width: 23.4375rem) {
+  .container {
+    width: 80%;
+    padding: 1.25rem;
+  }
+
+  .footer {
+    font-size: 0.6875rem;
+    width: 80%;
+  }
+}
